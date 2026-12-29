@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdelhafid Belfqir — Full-Stack Software Engineer</title>
+  <meta name="description" content="Portfolio d'Abdelhafid Belfqir (ajwadd) — Ingénieur Full-Stack Java / Spring Boot, Angular / React, Sécurité applicative (JWT, RBAC, Keycloak) et Cloud AWS." />
+  <meta property="og:title" content="Abdelhafid Belfqir — Full-Stack Software Engineer" />
+  <meta property="og:description" content="Java 17 • Spring Boot 3 • Angular • React • Sécurité IAM • AWS Cloud" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ajwadd.github.io" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">AB</span>
+        <span class="brand-name">Abdelhafid Belfqir</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#flagship" data-i18n="nav_flagship">Projets Phares</a>
+        <a href="#projects" data-i18n="nav_projects">Réalisations</a>
+        <a href="#skills" data-i18n="nav_skills">Expertise</a>
+        <a href="#architecture" data-i18n="nav_arch">Ingénierie</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="icon-btn" type="button" title="Switch language">EN</button>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme" title="Changer de thème">
+          <svg id="iconSun" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/ajwadd" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span data-i18n="hero_badge">Disponible • Ingénieur Full-Stack & Architecture Cloud</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero_greeting">Bonjour, je suis</span>
+            <span class="gradient-text">Abdelhafid Belfqir</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Je conçois et déploie des applications <strong>Full-Stack orientées production</strong>, avec une forte expertise en <strong>Java 17 / Spring Boot 3</strong>, <strong>Angular / React</strong>, <strong>Sécurité applicative (JWT, RBAC, Keycloak)</strong> et <strong>Cloud AWS</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#flagship" class="btn btn-primary" data-i18n="cta_projects">Découvrir mes projets</a>
+            <a href="#contact" class="btn btn-outline" data-i18n="cta_contact">Me contacter</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">25+</span>
+              <span class="metric-label" data-i18n="metric_repos">Dépôts GitHub publics</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">2017</span>
+              <span class="metric-label" data-i18n="metric_since">Actif sur GitHub depuis</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">End-to-End</span>
+              <span class="metric-label" data-i18n="metric_e2e">DDD • API • UI • AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap reveal">
+          <div class="profile-card">
+            <div class="profile-photo-ring">
+              <img src="assets/avatar.jpg" alt="Abdelhafid Belfqir" class="profile-photo" />
+            </div>
+            <div class="profile-info">
+              <h2>Abdelhafid Belfqir</h2>
+              <p class="mono">@ajwadd • Full-Stack Software Engineer</p>
+              <div class="profile-tags">
+                <span>Java 17</span>
+                <span>Spring Boot 3</span>
+                <span>Angular</span>
+                <span>React</span>
+                <span>AWS</span>
+              </div>
+            </div>
+            <div class="profile-footer">
+              <div class="mini-stat">
+                <span class="mono muted">Focus</span>
+                <strong data-i18n="card_focus">SaaS • FinTech • Cloud</strong>
+              </div>
+              <div class="mini-stat">
+                <span class="mono muted">Architecture</span>
+                <strong>DDD • Hexagonal</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP PROJECTS -->
+    <section id="flagship" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow mono" data-i18n="eyebrow_flagship">01 / PROJETS PHARES</span>
+          <h2 data-i18n="title_flagship">Systèmes Full-Stack conçus pour la production</h2>
+          <p data-i18n="desc_flagship">Des plateformes complètes combinant architecture backend rigoureuse, sécurité avancée, interfaces réactives et déploiement cloud.</p>
+        </div>
+
+        <div class="flagship-grid">
+          <!-- Flagship 1: MSH ERP -->
+          <article class="flagship-card reveal">
+            <div class="flagship-top">
+              <span class="badge badge-indigo">SaaS ERP & PMS</span>
+              <span class="mono muted">2026</span>
+            </div>
+            <h3>Morocco Smart Hospitality (MSH)</h3>
+            <p class="flagship-desc" data-i18n="msh_desc">
+              Plateforme SaaS ERP & PMS multi-tenant pour l'hôtellerie marocaine (Hôtels, Riads). Architecture Monolithe Modulaire DDD & Hexagonale avec isolation multi-tenant stricte, anti-double réservation native PostgreSQL (<code>btree_gist</code>), facturation fiscale marocaine (TVA & taxe de séjour), conformité CNDP et Concierge IA RAG.
+            </p>
+            <ul class="highlights">
+              <li data-i18n="msh_h1">Backend Spring Boot 3.3 / Java 17 : 8 modules DDD, Flyway, ArchUnit, JWT & paiement idempotent</li>
+              <li data-i18n="msh_h2">Frontend Angular Standalone & Signals : design system marocain, trilingue FR / AR (RTL) / EN</li>
+              <li data-i18n="msh_h3">Infra conteneurisée Docker Compose : PostgreSQL 16, MinIO S3 & Mailpit</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Java 17</span><span>Spring Boot 3.3</span><span>DDD / Hexagonal</span><span>PostgreSQL btree_gist</span><span>Angular Signals</span><span>Docker</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/ajwadd/msh-erp-backend" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                Backend Repo ↗
+              </a>
+              <a href="https://github.com/ajwadd/msh-erp-frontend" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                Frontend Repo ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Flagship 2: EventPro AWS -->
+          <article class="flagship-card reveal">
+            <div class="flagship-top">
+              <span class="badge badge-amber">Cloud AWS • Haute Concurrence</span>
+              <span class="mono muted">2026</span>
+            </div>
+            <h3>EventPro — Billetterie Cloud AWS</h3>
+            <p class="flagship-desc" data-i18n="eventpro_desc">
+              Plateforme complète de gestion d'événements et billetterie haute concurrence déployée en production sur AWS. Conçue pour garantir zéro surbooking grâce aux verrous pessimistes, réservations temporaires 10 min avec scheduler, paiements idempotents et compostage unique (<code>409 Conflict</code>).
+            </p>
+            <ul class="highlights">
+              <li data-i18n="ep_h1">API Spring Boot 3 : <code>PESSIMISTIC_WRITE</code>, JWT + RBAC (4 rôles), règle remboursement 48h, JUnit 5 / Mockito</li>
+              <li data-i18n="ep_h2">Angular SPA : Role Guards, intercepteur Bearer, checkout avec compte à rebours & scanner Check-In</li>
+              <li data-i18n="ep_h3">Déploiement AWS : Amazon EC2 (Linux 2023 / systemd) + Amazon RDS PostgreSQL privé chiffré SSL</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Spring Boot 3</span><span>JWT & RBAC</span><span>AWS EC2</span><span>Amazon RDS</span><span>Angular</span><span>JUnit 5</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/ajwadd/eventpro-api" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                Backend API ↗
+              </a>
+              <a href="https://github.com/ajwadd/eventpro-frontend" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                Frontend SPA ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow mono" data-i18n="eyebrow_projects">02 / AUTRES RÉALISATIONS GITHUB</span>
+          <h2 data-i18n="title_projects">Projets & Architectures</h2>
+          <p data-i18n="desc_projects">Sélection de projets open-source issus de mes 25+ dépôts GitHub couvrant microservices, gestion RH, flotte automobile, e-commerce et mobile.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrer les projets">
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Tous</button>
+          <button class="filter-btn" data-filter="java">Java / Spring Boot</button>
+          <button class="filter-btn" data-filter="angular">Angular / TypeScript</button>
+          <button class="filter-btn" data-filter="react">React / Node.js</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow mono" data-i18n="eyebrow_skills">03 / EXPERTISE TECHNIQUE</span>
+          <h2 data-i18n="title_skills">Stack maîtrisée de bout en bout</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">⚙️</div>
+            <h3 data-i18n="sk_be_title">Backend & Architecture</h3>
+            <p data-i18n="sk_be_desc">Conception d'APIs robustes, monolithes modulaires DDD, microservices et gestion de la concurrence transactionnelle.</p>
+            <div class="tech-pills">
+              <span>Java 17</span><span>Spring Boot 3</span><span>Spring Data JPA</span><span>Hibernate</span><span>Microservices</span><span>Node.js / Express</span><span>Laravel</span><span>Flyway</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">🔐</div>
+            <h3 data-i18n="sk_sec_title">Sécurité & IAM</h3>
+            <p data-i18n="sk_sec_desc">Sécurisation des APIs et isolation des données en production avec authentification moderne et contrôle d'accès granulaire.</p>
+            <div class="tech-pills">
+              <span>Spring Security</span><span>JWT</span><span>RBAC</span><span>Keycloak</span><span>OAuth 2.0 / OIDC</span><span>Anti-IDOR</span><span>Multi-Tenancy</span><span>CORS & SSL</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">🎨</div>
+            <h3 data-i18n="sk_fe_title">Frontend & Mobile</h3>
+            <p data-i18n="sk_fe_desc">Interfaces web réactives, ergonomiques et multilingues (y compris RTL) ainsi qu'applications mobiles cross-platform.</p>
+            <div class="tech-pills">
+              <span>Angular (Standalone)</span><span>Signals</span><span>TypeScript</span><span>React</span><span>Redux</span><span>Material UI</span><span>SCSS</span><span>Ionic / Capacitor</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">☁️</div>
+            <h3 data-i18n="sk_cloud_title">Cloud AWS, BDD & DevOps</h3>
+            <p data-i18n="sk_cloud_desc">Déploiement sécurisé sur le cloud, administration Linux, conteneurisation et tests automatisés.</p>
+            <div class="tech-pills">
+              <span>AWS EC2</span><span>Amazon RDS</span><span>VPC & Security Groups</span><span>PostgreSQL</span><span>MySQL</span><span>Docker</span><span>Linux / systemd</span><span>JUnit 5 & ArchUnit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGINEERING PRINCIPLES -->
+    <section id="architecture" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow mono" data-i18n="eyebrow_arch">04 / APPROCHE D'INGÉNIERIE</span>
+          <h2 data-i18n="title_arch">Ce qui distingue mes réalisations</h2>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-card reveal">
+            <span class="principle-num mono">01</span>
+            <h3 data-i18n="p1_title">Intégrité & Concurrence</h3>
+            <p data-i18n="p1_desc">Protection contre les conflits concurrents au niveau applicatif et base de données (verrous <code>PESSIMISTIC_WRITE</code>, contraintes d'exclusion PostgreSQL <code>btree_gist</code>, paiements idempotents).</p>
+          </div>
+          <div class="principle-card reveal">
+            <span class="principle-num mono">02</span>
+            <h3 data-i18n="p2_title">Architecture Maintenable</h3>
+            <p data-i18n="p2_desc">Découpage clair par domaines métier (DDD, Architecture Hexagonale, Monolithe Modulaire) validé automatiquement par des tests d'architecture ArchUnit.</p>
+          </div>
+          <div class="principle-card reveal">
+            <span class="principle-num mono">03</span>
+            <h3 data-i18n="p3_title">Security by Design</h3>
+            <p data-i18n="p3_desc">Secrets externalisés par variables d'environnement, bases RDS non-publiques chiffrées en SSL, JWT + RBAC strict et protection anti-IDOR.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box reveal">
+          <span class="eyebrow mono" data-i18n="eyebrow_contact">05 / CONTACT</span>
+          <h2 data-i18n="title_contact">Construisons votre prochain projet ensemble</h2>
+          <p data-i18n="desc_contact">Disponible pour des opportunités en tant qu'Ingénieur Full-Stack Java / Angular / Cloud AWS ou des missions d'architecture logicielle.</p>
+
+          <div class="contact-actions">
+            <a href="mailto:hafid.belfqir@gmail.com" class="btn btn-primary">
+              hafid.belfqir@gmail.com
+            </a>
+            <button id="copyEmailBtn" type="button" class="btn btn-outline" data-i18n="btn_copy_email">
+              Copier l'email
+            </button>
+            <a href="https://github.com/ajwadd" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              github.com/ajwadd ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Abdelhafid Belfqir (<a href="https://github.com/ajwadd" target="_blank" rel="noopener noreferrer">@ajwadd</a>)</p>
+      <p class="mono muted" data-i18n="footer_built">Conçu et déployé sur GitHub Pages</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
