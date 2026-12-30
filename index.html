@@ -75,7 +75,7 @@
 
           <div class="hero-metrics">
             <div class="metric">
-              <span class="metric-val">25+</span>
+              <span class="metric-val" id="liveRepoCount">31+</span>
               <span class="metric-label" data-i18n="metric_repos">Dépôts GitHub publics</span>
             </div>
             <div class="metric">
@@ -83,8 +83,8 @@
               <span class="metric-label" data-i18n="metric_since">Actif sur GitHub depuis</span>
             </div>
             <div class="metric">
-              <span class="metric-val">End-to-End</span>
-              <span class="metric-label" data-i18n="metric_e2e">DDD • API • UI • AWS</span>
+              <span class="metric-val" id="liveLastSync">Live</span>
+              <span class="metric-label" data-i18n="metric_e2e">Synchronisé avec GitHub</span>
             </div>
           </div>
         </div>
@@ -207,6 +207,20 @@
         </div>
 
         <div id="projectsGrid" class="projects-grid"></div>
+
+        <!-- LIVE GITHUB ACTIVITY -->
+        <div class="activity-wrap reveal">
+          <div class="activity-header">
+            <div>
+              <span class="eyebrow mono" data-i18n="eyebrow_activity">LIVE GITHUB FEED</span>
+              <h3 data-i18n="title_activity">Dernières actualités & commits GitHub</h3>
+            </div>
+            <button id="refreshGithubBtn" type="button" class="btn btn-sm btn-outline" data-i18n="btn_refresh">
+              ↻ Actualiser
+            </button>
+          </div>
+          <div id="activityFeed" class="activity-grid"></div>
+        </div>
       </div>
     </section>
 
